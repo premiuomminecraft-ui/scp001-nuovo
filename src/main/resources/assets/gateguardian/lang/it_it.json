@@ -1,0 +1,7 @@
+{
+  "entity.gateguardian.gate_guardian": "SCP-001 Il Guardiano del Cancello",
+  "entity.gateguardian.holy_pillar": "Pilastro di Luce",
+  "item.gateguardian.gate_guardian_spawn_egg": "Uovo di evocazione SCP-001",
+  "item.gateguardian.flaming_sword": "Spada Infuocata del Cancello",
+  "itemGroup.gateguardian": "SCP-001 Il Guardiano del Cancello"
+}

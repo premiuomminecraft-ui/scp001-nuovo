@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="gateguardian"
+version="2.0.0"
+displayName="SCP-001 The Gate Guardian"
+authors="Tu"
+description='''
+SCP-001 "The Gate Guardian": boss fight a tre fasi, con macchina a stati autoritativa sul server.
+
+Fase I  - Dormiente: sei ali lente, la spada resta visibile, osserva i giocatori e non attacca
+          finche' non viene provocato.
+Fase II - Divine Judgment: le sei ali si spiegano, l'energia dorata avvolge il corpo, gli occhi e
+          la lama si accendono. Abilita' unica: tre onde di energia divina su un'area larga.
+Fase III - Wrath of Eden: le ali si incendiano d'oro, gli attacchi cambiano. Abilita' finale:
+          anelli d'urto, raggi rotanti e distruzione dell'ambiente.
+
+Soglie delle fasi, vita, danni e tempi di ricarica sono regolabili in config/gateguardian-common.toml
+Evocalo con /summon gateguardian:gate_guardian
+'''
+
+[[dependencies.gateguardian]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gateguardian]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
